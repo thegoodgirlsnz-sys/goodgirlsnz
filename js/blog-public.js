@@ -25,7 +25,7 @@
       var img = p.cover_url
         ? '<div class="blog-card-img"><img src="' + G.esc(p.cover_url) + '" alt="' + G.esc(p.title) + '" loading="lazy" /></div>'
         : '';
-      return '<a class="blog-card" href="blog-post.html?slug=' + encodeURIComponent(p.slug) + '">' +
+      return '<a class="blog-card" href="/blog/' + encodeURIComponent(p.slug) + '">' +
         img +
         '<div class="blog-card-body">' +
           '<span class="blog-date">' + G.esc(G.formatDate(p.published_at)) + '</span>' +
@@ -53,6 +53,10 @@
     var loading = document.getElementById('loading');
     var notFound = document.getElementById('notFound');
     var slug = new URLSearchParams(location.search).get('slug');
+    if (!slug) {                                   // clean URL: /blog/<slug>
+      var m = location.pathname.match(/^\/blog\/([A-Za-z0-9-]+)\/?$/);
+      if (m) slug = m[1].toLowerCase();
+    }
     if (!slug) { if (loading) loading.hidden = true; if (notFound) notFound.hidden = false; return; }
     if (!sb) { showError(loading, 'Article is temporarily unavailable.'); return; }
 
@@ -84,6 +88,7 @@
       });
   }
 
-  if (listEl) loadList();
-  if (articleEl) loadArticle();
+  // Pages rendered on the server (netlify/edge-functions/blog.js) are already complete.
+  if (listEl && !listEl.hasAttribute('data-ssr')) loadList();
+  if (articleEl && !articleEl.hasAttribute('data-ssr')) loadArticle();
 })();

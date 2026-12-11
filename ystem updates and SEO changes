@@ -1,0 +1,53 @@
+warning: in the working copy of 'about.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-blog-editor.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-blog.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-dashboard.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-editor.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-worker.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin-workers.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blog-post.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blog.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'booking-form.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'booking.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'contact.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/admin.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/blog.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/workers.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'faqs.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/admin-blog-editor.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/admin-blog.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/admin-editor.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/admin-worker.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/admin-workers.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/blog-common.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/blog-public.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/loader.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/workers.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'meet-the-girls.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'missy-availability.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'netlify.toml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'robots.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'service-detail.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'services.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sitemap.xml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase-blog.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase-workers.sql', LF will be replaced by CRLF the next time Git touches it
+ about.html              | 1251 [32m+++++++++++[m[31m-----------[m
+ blog-post.html          |   58 [32m+[m[31m-[m
+ blog.html               |   73 [32m+[m[31m-[m
+ booking-form.html       | 1987 [32m+++++++++++++++++[m[31m------------------[m
+ booking.html            | 1420 [32m++++++++++++[m[31m-------------[m
+ contact.html            | 1735 [32m+++++++++++++++[m[31m----------------[m
+ css/blog.css            |    5 [32m+[m
+ faqs.html               | 1807 [32m++++++++++++++++[m[31m----------------[m
+ index.html              | 2646 [32m++++++++++++++++++++++++[m[31m-----------------------[m
+ js/blog-common.js       |   15 [32m+[m[31m-[m
+ js/blog-public.js       |   11 [32m+[m[31m-[m
+ meet-the-girls.html     | 2045 [32m++++++++++++++++++[m[31m------------------[m
+ missy-availability.html | 1441 [32m+++++++++++++[m[31m-------------[m
+ netlify.toml            |  157 [32m+[m[31m--[m
+ service-detail.html     | 1944 [32m+++++++++++++++++[m[31m-----------------[m
+ services.html           | 2151 [32m+++++++++++++++++++[m[31m-------------------[m
+ sitemap.xml             |   74 [32m+[m[31m-[m
+ 17 files changed, 9503 insertions(+), 9317 deletions(-)

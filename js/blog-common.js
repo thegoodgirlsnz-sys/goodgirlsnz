@@ -43,7 +43,8 @@
   var ALLOWED_TAGS = {
     P: 1, BR: 1, H2: 1, H3: 1, H4: 1, STRONG: 1, B: 1, EM: 1, I: 1, U: 1, SPAN: 1,
     UL: 1, OL: 1, LI: 1, A: 1, BLOCKQUOTE: 1, DIV: 1, FIGURE: 1, FIGCAPTION: 1,
-    IMG: 1, IFRAME: 1, VIDEO: 1, SOURCE: 1
+    IMG: 1, IFRAME: 1, VIDEO: 1, SOURCE: 1,
+    TABLE: 1, THEAD: 1, TBODY: 1, TR: 1, TH: 1, TD: 1
   };
   var DROP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEMPLATE: 1, OBJECT: 1, EMBED: 1, LINK: 1, META: 1, FORM: 1 };
 
@@ -61,9 +62,10 @@
     return out.join(';');
   }
 
-  function safeUrl(url, allowHttpsOnly) {
+  function safeUrl(url, allowHttpsOnly, allowInternal) {
     var u = String(url || '').trim();
     if (/^https:\/\//i.test(u)) return u;
+    if (allowInternal && /^\/(?!\/)/.test(u)) return u;          // site-internal link such as /services
     if (!allowHttpsOnly && /^(mailto:|tel:)/i.test(u)) return u;
     return null;
   }
@@ -98,8 +100,13 @@
           return;
         }
         if (tag === 'A' && name === 'href') {
-          var h = safeUrl(attr.value, false);
-          if (h) { child.setAttribute('href', h); child.setAttribute('target', '_blank'); child.setAttribute('rel', 'noopener'); keep = true; }
+          var h = safeUrl(attr.value, false, true);
+          if (h) {
+            child.setAttribute('href', h);
+            if (/^https:\/\//i.test(h)) child.setAttribute('target', '_blank'); else child.removeAttribute('target');
+            child.setAttribute('rel', 'noopener');
+            keep = true;
+          }
         }
         if (tag === 'IMG' && (name === 'src')) { var s = safeUrl(attr.value, true); if (s) { child.setAttribute('src', s); keep = true; } }
         if ((tag === 'VIDEO' || tag === 'SOURCE') && name === 'src') { var vs = safeUrl(attr.value, true); if (vs) { child.setAttribute('src', vs); keep = true; } }

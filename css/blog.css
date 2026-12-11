@@ -84,3 +84,8 @@
   .article-body figure.blog-media{float:none !important;width:100% !important;margin-left:auto;margin-right:auto}
   .blog-grid{grid-template-columns:1fr}
 }
+
+/* ---------- tables (comparison tables inside articles) ---------- */
+.article-body table{width:100%;border-collapse:collapse;margin:1.6em 0;font-size:.95em;display:block;overflow-x:auto}
+.article-body th,.article-body td{border:1px solid rgba(201,168,76,.28);padding:10px 12px;text-align:left;vertical-align:top}
+.article-body th{background:rgba(201,168,76,.10);font-weight:600}
