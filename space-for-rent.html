@@ -72,6 +72,11 @@
     .fact span { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem; padding-top: 4px; }
     .fact strong { color: var(--white); font-weight: 400; font-size: 1.05rem; text-align: right; }
 
+    /* CTA */
+    .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-style: italic; margin-bottom: 20px; }
+    .cta-title em { color: var(--gold); font-style: normal; }
+    .cta-text { color: var(--text-muted); max-width: 520px; margin: 0 auto 40px; }
+
     /* BUTTONS */
     .btn { display: inline-block; padding: 14px 40px; border-radius: 2px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 0.85rem; border: 1px solid transparent; transition: all 0.3s ease; }
     .btn-gold { background: var(--gold); color: var(--dark); border-color: var(--gold); }
@@ -157,9 +162,9 @@
   <!-- HERO -->
   <section class="page-hero">
     <div class="container">
-      <p class="eyebrow">Room Hire · West Auckland</p>
-      <h1>Space for <em>Rent</em></h1>
-      <p>A private, fully equipped suite for independent practitioners, available by the hour. Your bookings, your clients and your rates stay entirely yours.</p>
+      <p data-cms="space.t001" class="eyebrow">Room Hire · West Auckland</p>
+      <h1 data-cms="space.t002">Space for <em>Rent</em></h1>
+      <p data-cms="space.t003">A private, fully equipped suite for independent practitioners, available by the hour. Your bookings, your clients and your rates stay entirely yours.</p>
     </div>
   </section>
 
@@ -167,26 +172,26 @@
   <section class="section section-dark">
     <div class="container">
       <div class="section-header">
-        <p class="eyebrow">How It Works</p>
-        <h2>Simple, <em>private</em> and flexible</h2>
-        <p>Hire the suite for the hours you need. The space is set up and ready for your session.</p>
+        <p data-cms="space.t004" class="eyebrow">How It Works</p>
+        <h2 data-cms="space.t005">Simple, <em>private</em> and flexible</h2>
+        <p data-cms="space.t006">Hire the suite for the hours you need. The space is set up and ready for your session.</p>
       </div>
 
       <div class="card-grid">
         <div class="card">
           <div class="card-icon">✦</div>
-          <h3>Private Suite</h3>
-          <p>A discreet, well-presented room with everything set up and ready for your session.</p>
+          <h3 data-cms="space.t007">Private Suite</h3>
+          <p data-cms="space.t008">A discreet, well-presented room with everything set up and ready for your session.</p>
         </div>
         <div class="card">
           <div class="card-icon">◈</div>
-          <h3>Flexible Hours</h3>
-          <p>Book the hours that suit you. Room hire is $50 per hour, with no obligation beyond your booked time.</p>
+          <h3 data-cms="space.t009">Flexible Hours</h3>
+          <p data-cms="space.t010">Book the hours that suit you, with no obligation beyond your booked time.</p>
         </div>
         <div class="card">
           <div class="card-icon">❀</div>
-          <h3>Independent</h3>
-          <p>You operate independently and choose your own clients. You can decline any booking at any time.</p>
+          <h3 data-cms="space.t011">Independent</h3>
+          <p data-cms="space.t012">You operate independently and choose your own clients. You can decline any booking at any time.</p>
         </div>
       </div>
     </div>
@@ -196,26 +201,26 @@
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <p class="eyebrow">The Details</p>
-        <h2>Room <em>hire</em> at a glance</h2>
+        <p data-cms="space.t013" class="eyebrow">The Details</p>
+        <h2 data-cms="space.t014">Room <em>hire</em> at a glance</h2>
       </div>
 
       <div class="facts">
         <div class="fact">
           <span>Rate</span>
-          <strong>$50 per hour</strong>
+          <strong data-cms="space.rate">$50 per hour</strong>
         </div>
         <div class="fact">
           <span>Booking</span>
-          <strong>By appointment, by enquiry</strong>
+          <strong data-cms="space.booking">By appointment, by enquiry</strong>
         </div>
         <div class="fact">
           <span>Location</span>
-          <strong>West Auckland (address shared privately)</strong>
+          <strong data-cms="space.location">West Auckland (address shared privately)</strong>
         </div>
         <div class="fact">
           <span>Eligibility</span>
-          <strong>Adults 18 years and over</strong>
+          <strong data-cms="space.eligibility">Adults 18 years and over</strong>
         </div>
       </div>
     </div>
@@ -224,10 +229,10 @@
   <!-- CTA -->
   <section class="section section-dark">
     <div class="container" style="text-align: center;">
-      <p class="eyebrow">Get in Touch</p>
-      <h2 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-style: italic; margin-bottom: 20px;">Interested in <em style="color: var(--gold); font-style: normal;">room hire</em>?</h2>
-      <p style="color: var(--text-muted); max-width: 520px; margin: 0 auto 40px;">Send us a message with your preferred days and hours and we will get back to you to talk through the details.</p>
-      <a href="/contact" class="btn btn-gold">Enquire Now</a>
+      <p data-cms="space.t015" class="eyebrow">Get in Touch</p>
+      <h2 data-cms="space.t016" class="cta-title">Interested in <em>room hire</em>?</h2>
+      <p data-cms="space.t017" class="cta-text">Send us a message with your preferred days and hours and we will get back to you to talk through the details.</p>
+      <a data-cms="space.t018" href="/contact" class="btn btn-gold">Enquire Now</a>
     </div>
   </section>
 </main>
@@ -238,8 +243,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">Good <span>Girls</span></div>
-        <p style="font-style: italic; color: var(--gold); margin-bottom: 16px;">Private. Intentional. Beautifully presented.</p>
-        <p>Private sensual massage in West Auckland. Sensual, sophisticated, and discreet.</p>
+        <p data-cms="global.footer_tagline" style="font-style: italic; color: var(--gold); margin-bottom: 16px;">Private. Intentional. Beautifully presented.</p>
+        <p data-cms="global.footer_description">Private sensual massage in West Auckland. Sensual, sophisticated, and discreet.</p>
       </div>
 
       <div class="footer-col">
@@ -262,15 +267,15 @@
 
       <div class="footer-col">
         <h4>Contact</h4>
-        <a href="tel:+64211134233">021 113 4233</a>
-        <a href="mailto:thegoodgirlsnz@gmail.com">thegoodgirlsnz@gmail.com</a>
-        <span>West Auckland, NZ</span>
+        <a data-cms="global.phone" href="tel:+64211134233">021 113 4233</a>
+        <a data-cms="global.email" href="mailto:thegoodgirlsnz@gmail.com">thegoodgirlsnz@gmail.com</a>
+        <span data-cms="global.location">West Auckland, NZ</span>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 Good Girls. All rights reserved.</span>
-      <span>Private · Discreet · By Appointment</span>
+      <span data-cms="global.copyright">© 2026 Good Girls. All rights reserved.</span>
+      <span data-cms="global.footer_note">Private · Discreet · By Appointment</span>
     </div>
   </div>
 </footer>
@@ -297,5 +302,8 @@
     });
   });
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="js/loader.js"></script>
 </body>
 </html>
