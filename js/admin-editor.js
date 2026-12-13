@@ -11,9 +11,11 @@
     about:    { title: 'About',                   url: 'about.html' },
     services: { title: 'Services & Prices',       url: 'services.html' },
     meet:     { title: 'Meet the Girls',          url: 'meet-the-girls.html' },
+    space:    { title: 'Space for Rent',        url: 'space-for-rent.html' },
     faqs:     { title: 'FAQs & Etiquette',        url: 'faqs.html' },
     contact:  { title: 'Contact Page',            url: 'contact.html' },
     global:   { title: 'Phone, Email & Footer',   url: 'index.html' }
+    
   };
   var BUCKET = 'site-images';
   var MAX_WIDTH = 1600;
